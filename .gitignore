@@ -1,0 +1,32 @@
+# ---- Unity (proyecto en DarkFantasy/) ----
+DarkFantasy/[Ll]ibrary/
+DarkFantasy/[Tt]emp/
+DarkFantasy/[Oo]bj/
+DarkFantasy/[Bb]uild/
+DarkFantasy/[Bb]uilds/
+DarkFantasy/[Ll]ogs/
+DarkFantasy/[Uu]serSettings/
+DarkFantasy/[Mm]emoryCaptures/
+DarkFantasy/[Rr]ecordings/
+
+# Crash reports
+sysinfo.txt
+*.stackdump
+
+# ---- IDEs ----
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# ---- SO ----
+Thumbs.db
+Desktop.ini
+.DS_Store
